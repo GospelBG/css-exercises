@@ -10,6 +10,21 @@ img {
 .title {
   font-size: 36px;
   font-weight: 900;
+  text-align: center;
+}
+
+.fruits {
+  margin-top: 32px;
+  padding: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.item {
+  width: 200px;
+  text-align: center;
+  gap: 52px;
 }
 
 /* do not edit this footer */
